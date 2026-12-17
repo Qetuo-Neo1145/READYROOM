@@ -1,0 +1,30 @@
+name: 测试反馈
+description: 记录启动、装配、贴图、保存或 MOD 方面的使用体验。
+title: "[反馈] "
+body:
+  - type: markdown
+    attributes:
+      value: "请遮挡账号、路径和个人信息。不要上传订单、完整数据库或可执行文件。"
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本与系统版本
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 想做什么？按什么顺序操作？
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 实际结果是什么？
+      description: 如涉及存档，请说明重启后原方案和新方案能否打开。操作顺利也欢迎记录用时。
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 可复现频率、示例包版本及已遮挡个人信息的截图（选填）

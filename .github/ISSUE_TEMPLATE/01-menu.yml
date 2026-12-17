@@ -1,0 +1,30 @@
+name: 免费点菜
+description: 提一件想搭的装备、一种配色或一项功能。已有类似建议请给原帖点个赞。
+title: "[点菜] "
+body:
+  - type: markdown
+    attributes:
+      value: "这是公开提议。请不要留下联系方式或付款凭证。每帖一件事，方便合并和计票。"
+  - type: dropdown
+    id: category
+    attributes:
+      label: 想点哪一类？
+      options:
+        - 装备或部件
+        - 配色或贴图
+        - 搭配预设
+        - 软件功能
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你想要什么？准备怎么用？
+      placeholder: 例如，想用同一套搭配对比两种配色，导出一张并排的图。
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: 公开参考链接（选填）
+      description: 请只贴可公开访问的链接，不要上传未获许可的图片或素材包。

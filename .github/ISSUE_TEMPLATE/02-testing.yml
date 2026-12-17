@@ -1,0 +1,28 @@
+name: 首轮体验意向
+description: 分享一个你想试的任务，帮助安排首轮测试。
+title: "[体验] "
+body:
+  - type: markdown
+    attributes:
+      value: "公开回复无需留下私人联系方式。报名免费，后续请留意本帖。"
+  - type: textarea
+    id: task
+    attributes:
+      label: 你希望用整备室完成哪件事？
+      placeholder: 例如，复刻手上的一整套搭配，保存两个备选方案。
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Windows 版本和显示缩放（选填）
+      placeholder: Windows 11，125%
+  - type: dropdown
+    id: profile
+    attributes:
+      label: 哪个描述最接近你？（选填）
+      options:
+        - 第一次用这类工具
+        - 经常做装备搭配
+        - 会画贴图或制作 MOD
+        - 其他
