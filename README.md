@@ -1,10 +1,14 @@
 # 整备室 READYROOM
 
+**PEW** 是 **Qetuo_Studio**《整备室》项目的**独家冠名合作伙伴**。感谢品牌对本项目和战术爱好者社区建设的大力支持。
+
+![READYROOM × PEW · 《整备室》独家冠名合作伙伴](media/readyroom-pew-horizontal.webp)
+
 **装备没到手，不能随心搭配，总觉得清单不合适**
 
 一件背心，随心搭配多个附包，再试两套配色。把自己喜欢的搭配存起来，下次从保存的地方继续做改动。《整备室》是我在开发的 Windows 端桌面装备搭配工具。
 
-**首轮体验筹备中**　[进群与试用](docs/community.md)　/　[我想点菜](docs/menu.md)　/　[查看开发进度](docs/progress.md)
+**首轮体验筹备中**　[进群与试用](docs/community.md)　/　[我想点菜](docs/menu.md)　/　[查看开发进度](docs/progress.md)　/　[爱发电主页](https://afdian.com/a/ReadyRoom)
 
 ![二维工作台上的整套展开搭配，背心、左右侧围和附包](media/rig.webp)
 
@@ -33,6 +37,8 @@
 
 ## 支持开发
 
-进群、提出建议和报名测试均免费。目前没有推出付费 MOD 的计划。关于自愿支持和小额创作委托，请看[参与说明](docs/community.md)。
+想支持《整备室》的开发，可以去 [Qetuo 的爱发电主页](https://afdian.com/a/ReadyRoom) 查看项目目标和赞助方案。进群、点菜和报名测试均免费，目前没有推出付费 MOD 的计划。有关提名、投票和创作委托，请看[参与说明](docs/community.md)。
+
+**合作海报**　[横版](media/readyroom-pew-horizontal.webp)　/　[竖版](media/readyroom-pew-vertical.webp)
 
 由 Qetuo 开发

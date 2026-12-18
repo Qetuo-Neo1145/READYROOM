@@ -4,7 +4,7 @@ title: "[点菜] "
 body:
   - type: markdown
     attributes:
-      value: "这是公开提议。请不要留下联系方式或付款凭证。每帖一件事，方便合并和计票。"
+      value: "这是公开提议。请不要留下联系方式或付款凭证。每帖一件事，方便合并同类建议、了解大家的需求。点赞不计入选题投票。"
   - type: dropdown
     id: category
     attributes:
