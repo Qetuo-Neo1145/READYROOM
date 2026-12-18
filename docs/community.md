@@ -2,13 +2,19 @@
 
 [返回首页](../README.md) 　[免费点菜](menu.md) 　[版本进度](progress.md)
 
-## 交流群
+## QQ 用户交流群
 
-交流群正在筹备。开放后会在这里更新加入方式。不想进群也可以参加公开讨论，下载通知会同步到本仓库的 Releases。
+[点击加入「整备室摔跤大赛一群」](https://qm.qq.com/q/ysVPbaxY1q)，或在 QQ 搜索群号 `1140662818`。欢迎晒搭配、聊装备，也可以告诉我你想试什么功能。
+
+[![整备室用户交流群，点击或用 QQ 扫码加入，群号 1140662818](../media/readyroom-qq.webp)](https://qm.qq.com/q/ysVPbaxY1q)
+
+[查看竖版入群海报](../media/readyroom-qq-poster.webp)
+
+进群免费。不进群也可以报名和参与讨论，体验包开放下载时会在 [Releases](https://github.com/Qetuo-Neo1145/READYROOM/releases) 公布。
 
 ## 先报个名
 
-点击仓库顶部的 **Issues → New issue → 首轮体验意向**。写一件你想试的事就行。比如「把现在这套搭配存下来，换两种配色对比，看朋友能否打开我的方案」。
+[填写首轮体验意向](https://github.com/Qetuo-Neo1145/READYROOM/issues/new?template=02-testing.yml)，写一件你想试的事就行。比如「把现在这套搭配存下来，换两种配色对比，看朋友能否打开我的方案」。
 
 首轮将分批邀请。请留意自己帖子的回复。公开留言里请不要填手机号、社交账号、订单号或收款信息。报名无需付费，也不保证入选。
 

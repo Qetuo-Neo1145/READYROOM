@@ -8,7 +8,7 @@
 
 一件背心，随心搭配多个附包，再试两套配色。把自己喜欢的搭配存起来，下次从保存的地方继续做改动。《整备室》是我在开发的 Windows 端桌面装备搭配工具。
 
-**首轮体验筹备中**　[进群与试用](docs/community.md)　/　[我想点菜](docs/menu.md)　/　[查看开发进度](docs/progress.md)　/　[爱发电主页](https://afdian.com/a/ReadyRoom)
+**首轮体验筹备中**　[加入 QQ 群](https://qm.qq.com/q/ysVPbaxY1q)　/　[试用说明](docs/community.md)　/　[我想点菜](docs/menu.md)　/　[查看开发进度](docs/progress.md)　/　[爱发电主页](https://afdian.com/a/ReadyRoom)
 
 ![二维工作台上的整套展开搭配，背心、左右侧围和附包](media/rig.webp)
 
@@ -16,7 +16,11 @@
 
 如果你第一次打开《整备室》，能不能自己换好一个附包，另存一套新方案，关掉软件再找回来？
 
-本轮免费。我想听听你在哪一步停了下来，也想看看你会怎么搭。现在可以在仓库顶部选择 **Issues → New issue → 首轮体验意向**。不方便使用 GitHub 的朋友可以关注[交流群消息](docs/community.md)。
+本轮免费。我想听听你在哪一步停了下来，也想看看你会怎么搭。欢迎[填写首轮体验意向](https://github.com/Qetuo-Neo1145/READYROOM/issues/new?template=02-testing.yml)，或进群聊聊你想试的功能。
+
+[![整备室用户交流群，点击或用 QQ 扫码加入，群号 1140662818](media/readyroom-qq.webp)](https://qm.qq.com/q/ysVPbaxY1q)
+
+[用 QQ 加群](https://qm.qq.com/q/ysVPbaxY1q)　群号 `1140662818`　·　群名「整备室摔跤大赛一群」　·　[进群与试用说明](docs/community.md)
 
 ## 从一件装备到一套方案
 
